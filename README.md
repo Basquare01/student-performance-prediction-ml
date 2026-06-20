@@ -251,7 +251,7 @@ student-performance-prediction-ml/
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/student-performance-prediction-ml.git
+git clone https://github.com/Basquare01/student-performance-prediction-ml.git
 ```
 
 Move into the project directory:
